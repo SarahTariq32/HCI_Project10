@@ -18,3 +18,4 @@ __pycache__/
 *.tflite
 *.task
 .env
+/.tools/
