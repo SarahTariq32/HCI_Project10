@@ -1,0 +1,64 @@
+{
+  "classes": 40,
+  "train": 1599,
+  "validation": 400,
+  "test": 798,
+  "seed": 20261126,
+  "numpy": "1.26.4",
+  "split": "desktop train/validation; mobile source held out",
+  "selected": {
+    "phases": 1,
+    "k": 1,
+    "top1": 0.9975
+  },
+  "validation_candidates": [
+    {
+      "phases": 1,
+      "k": 1,
+      "top1": 0.9975
+    },
+    {
+      "phases": 1,
+      "k": 3,
+      "top1": 0.995
+    },
+    {
+      "phases": 1,
+      "k": 5,
+      "top1": 0.995
+    },
+    {
+      "phases": 1,
+      "k": 7,
+      "top1": 0.9875
+    },
+    {
+      "phases": 12,
+      "k": 1,
+      "top1": 0.9825
+    },
+    {
+      "phases": 12,
+      "k": 3,
+      "top1": 0.98
+    },
+    {
+      "phases": 12,
+      "k": 5,
+      "top1": 0.9775
+    },
+    {
+      "phases": 12,
+      "k": 7,
+      "top1": 0.9775
+    }
+  ],
+  "threshold": 0.060000000000000005,
+  "validation_coverage": 0.9925,
+  "validation_accepted_accuracy": 0.9974811083123426,
+  "test_top1": 0.7781954887218046,
+  "test_coverage": 0.8784461152882206,
+  "test_accepted_accuracy": 0.797432239657632,
+  "inference_ms_p50": 0.944450031965971,
+  "inference_ms_p95": 1.382000045850873
+}

@@ -1,0 +1,41 @@
+index,source_label,display_word,training,validation,test
+0,absolutely,absolutely,40,10,19
+1,airplane,airplane,40,10,20
+2,all,all,40,10,20
+3,arrival,arrival,40,10,20
+4,assalam-o-alaikum,Assalam-o-alaikum,40,10,19
+5,atm,ATM,40,10,20
+6,bald,bald,40,10,20
+7,beach,beach,40,10,20
+8,beak,beak,39,10,20
+9,bear,bear,40,10,20
+10,bed,bed,40,10,20
+11,bicycle,bicycle,40,10,20
+12,both,both,40,10,20
+13,bring,bring,40,10,20
+14,bulb,bulb,40,10,20
+15,cartoon,cartoon,40,10,20
+16,chimpanzee,chimpanzee,40,10,20
+17,cupboard,cupboard,40,10,20
+18,deer,deer,40,10,20
+19,door,door,40,10,20
+20,excuseme,excuse me,40,10,20
+21,garden,garden,40,10,20
+22,generator,generator,40,10,20
+23,goodbye,goodbye,40,10,20
+24,goodmorning,good morning,40,10,20
+25,hello,hello,40,10,20
+26,lifejacket,life jacket,40,10,20
+27,mobile_phone,mobile phone,40,10,20
+28,nailcutter,nail cutter,40,10,20
+29,peacock,peacock,40,10,20
+30,policecar,police car,40,10,20
+31,shampoo,shampoo,40,10,20
+32,sunglasses,sunglasses,40,10,20
+33,thankyou,thank you,40,10,20
+34,tissue,tissue,40,10,20
+35,toothbrush,toothbrush,40,10,20
+36,toothpaste,toothpaste,40,10,20
+37,umbrella,umbrella,40,10,20
+38,water,water,40,10,20
+39,welldone,well done,40,10,20

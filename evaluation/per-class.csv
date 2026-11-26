@@ -1,0 +1,41 @@
+word,test_count,correct,accuracy
+absolutely,19,18,0.9473684210526315
+airplane,20,6,0.3
+all,20,15,0.75
+arrival,20,8,0.4
+Assalam-o-alaikum,19,19,1.0
+ATM,20,14,0.7
+bald,20,19,0.95
+beach,20,20,1.0
+beak,20,15,0.75
+bear,20,9,0.45
+bed,20,18,0.9
+bicycle,20,20,1.0
+both,20,20,1.0
+bring,20,19,0.95
+bulb,20,18,0.9
+cartoon,20,20,1.0
+chimpanzee,20,20,1.0
+cupboard,20,18,0.9
+deer,20,20,1.0
+door,20,20,1.0
+excuse me,20,19,0.95
+garden,20,5,0.25
+generator,20,5,0.25
+goodbye,20,3,0.15
+good morning,20,19,0.95
+hello,20,18,0.9
+life jacket,20,20,1.0
+mobile phone,20,0,0.0
+nail cutter,20,20,1.0
+peacock,20,19,0.95
+police car,20,20,1.0
+shampoo,20,9,0.45
+sunglasses,20,20,1.0
+thank you,20,19,0.95
+tissue,20,20,1.0
+toothbrush,20,20,1.0
+toothpaste,20,1,0.05
+umbrella,20,19,0.95
+water,20,14,0.7
+well done,20,15,0.75

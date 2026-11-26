@@ -1,0 +1,32 @@
+﻿* { box-sizing: border-box; }
+:root { color-scheme: light; font-family: Inter, system-ui, sans-serif; color: #152832; background: #f0f5f4; }
+body { margin: 0; }
+main { max-width: 72rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+header { margin-bottom: 1.6rem; }
+h1 { font-size: clamp(2rem, 5vw, 3.4rem); margin: 0 0 .5rem; letter-spacing: -.045em; }
+h2 { margin: 0 0 1rem; font-size: 1.25rem; }
+p, small { line-height: 1.55; }
+summary { color: #096652; cursor: pointer; width: fit-content; font-weight: 700; }
+.layout { display: grid; grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr); gap: 1rem; }
+section, .prototype { background: white; padding: clamp(1rem, 2vw, 1.6rem); border: 1px solid #cbdad9; border-radius: 1rem; }
+.prototype { margin-bottom: 1rem; border-color: #976106; background: #fff7e4; }
+.prototype label { display: block; margin: .6rem 0 .3rem; }
+.prototype select, button { max-width: 100%; }
+.prototype, section { min-width: 0; overflow-wrap: anywhere; }
+.view { display: grid; place-items: center; min-height: 10rem; background: #152f3a; color: #eaf7f7; border-radius: .7rem; overflow: hidden; }
+video { width: 100%; max-height: 24rem; object-fit: contain; transform: scaleX(-1); }
+.controls { display: flex; flex-wrap: wrap; gap: .55rem; margin: 1rem 0; }
+button, input, select { font: inherit; min-height: 2.75rem; border-radius: .55rem; }
+button { background: #096652; color: white; padding: .55rem .9rem; border: 1px solid #096652; font-weight: 700; cursor: pointer; }
+button.secondary { background: #eaf4ef; color: #14493d; border-color: #aecabf; }
+button:disabled { opacity: .65; cursor: default; }
+:focus-visible { outline: 3px solid #234fa4; outline-offset: 3px; }
+input, select { border: 1px solid #899fa4; padding: .45rem .7rem; color: inherit; background: white; }
+input { display: block; width: 100%; margin-top: .35rem; }
+.source, .scope, small { color: #445e64; }
+.word { font-size: clamp(2rem, 4vw, 3rem); font-weight: 750; overflow-wrap: anywhere; }
+#error { color: #9c2529; font-weight: 650; }
+#error:empty { margin: 0; }
+progress { display: block; width: 100%; accent-color: #096652; }
+[hidden] { display: none !important; }
+@media (max-width: 44rem) { .layout { grid-template-columns: minmax(0, 1fr); } }

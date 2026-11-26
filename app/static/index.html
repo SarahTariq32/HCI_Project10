@@ -1,0 +1,73 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PSL Word Recognition</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>PSL Word Recognition</h1>
+      <p>Capture one supported Pakistan Sign Language sign. Check the suggested word before you share it.</p>
+      <details><summary id="vocabulary-title">Supported words</summary><p id="words">Loading vocabulary…</p></details>
+    </header>
+    <aside id="prototype" class="prototype" hidden>
+      <strong>Design preview. All camera and recognition outcomes here are simulated.</strong>
+      <label for="scenario">Simulated outcome</label>
+      <select id="scenario">
+        <option value="success">Result ready</option><option value="low">Uncertain result</option>
+        <option value="denied">Permission denied</option><option value="missing">Camera unavailable</option>
+        <option value="hands">No hands</option><option value="partial">Partial landmarks</option>
+        <option value="unstable">Close scores</option><option value="model">Model unavailable</option>
+        <option value="timeout">Timed out</option>
+      </select>
+    </aside>
+    <div class="layout">
+      <section aria-labelledby="camera-heading">
+        <h2 id="camera-heading">Camera</h2>
+        <div class="view">
+          <video id="video" autoplay muted playsinline hidden aria-label="Local camera preview"></video>
+          <div id="camera-placeholder">Camera off</div>
+        </div>
+        <p id="status" role="status" aria-live="polite">Camera is off. Enable it when you are ready.</p>
+        <progress id="progress" max="60" value="0" aria-label="Sign capture progress" hidden></progress>
+        <div class="controls">
+          <button id="enable" type="button">Enable camera</button>
+          <button id="capture" type="button" hidden>Capture sign</button>
+          <button id="cancel" class="secondary" type="button" hidden>Cancel</button>
+          <button id="stop" class="secondary" type="button" hidden>Stop camera</button>
+          <button id="replay" class="secondary" type="button" hidden>Replay dataset sample</button>
+        </div>
+        <small>Camera frames are processed on this computer and discarded.</small>
+      </section>
+      <section aria-labelledby="result-heading">
+        <h2 id="result-heading" tabindex="-1">Result</h2>
+        <p id="error" role="alert"></p>
+        <p id="empty">Your suggested word will appear here after a capture.</p>
+        <div id="prediction" hidden>
+          <p id="source" class="source"></p><div id="word" class="word"></div><p id="certainty"></p>
+          <div class="controls" id="result-actions">
+            <button id="accept" type="button">Accept word</button>
+            <button id="correct" class="secondary" type="button">Correct</button>
+            <button id="retry" class="secondary" type="button">Retry</button>
+          </div>
+          <form id="correction" hidden>
+            <label for="edit">Enter the intended word</label>
+            <input id="edit" maxlength="80" required>
+            <div class="controls"><button type="submit">Save correction</button><button id="undo-edit" class="secondary" type="button">Cancel correction</button></div>
+          </form>
+          <div class="controls" id="confirmed-actions" hidden>
+            <button id="speak" class="secondary" type="button">Speak word</button>
+            <button id="undo" class="secondary" type="button">Undo</button>
+            <button id="next" type="button">Next sign</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <p class="scope">For isolated words and demonstrations. Use an agreed alternative for conversation or important decisions.</p>
+  </main>
+</body>
+</html>
