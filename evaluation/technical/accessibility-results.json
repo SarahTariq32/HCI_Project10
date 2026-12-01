@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-01",
+  "method": "Focused developer checks of the working app; synthetic camera; no human participants",
+  "tests": [
+    {
+      "check": "Keyboard enable and focus moves to Capture",
+      "result": "Pass"
+    },
+    {
+      "check": "Document language, form/progress labels and status/error semantics",
+      "result": "Pass"
+    },
+    {
+      "check": "375px layout at 100% root text size",
+      "result": "Pass"
+    },
+    {
+      "check": "375px layout at 200% root text size",
+      "result": "Pass"
+    },
+    {
+      "check": "1280px layout at 100% root text size",
+      "result": "Pass"
+    },
+    {
+      "check": "1280px layout at 200% root text size",
+      "result": "Pass"
+    },
+    {
+      "check": "Five defined normal-text colour pairs meet 4.5:1",
+      "result": "Pass",
+      "pairs": [
+        {
+          "name": "Body text",
+          "ratio": 13.81
+        },
+        {
+          "name": "Primary button",
+          "ratio": 6.92
+        },
+        {
+          "name": "Secondary button",
+          "ratio": 9.11
+        },
+        {
+          "name": "Muted text on white",
+          "ratio": 6.93
+        },
+        {
+          "name": "Error text",
+          "ratio": 7.75
+        }
+      ]
+    },
+    {
+      "check": "pagehide handler releases synthetic camera tracks",
+      "result": "Pass"
+    }
+  ],
+  "limits": [
+    "Not a full WCAG audit",
+    "Screen reader and physical-device usability not tested",
+    "Defined text pairs only; all dynamic colour combinations not audited",
+    "pagehide dispatched programmatically rather than physical-device navigation"
+  ]
+}

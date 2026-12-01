@@ -12,7 +12,7 @@ Double-click `start-prototype.cmd`, keep its terminal open, and visit http://loc
 - design: user flows, STN, sketches, visual screens, mapping and clickable preview.
 - diagrams: system architecture and code/state mapping.
 - evaluation: actual model/developer results, task methods, transition coverage and repeatable checks.
-- documents: prompts, manual, design rationale with appendices, implementation/evaluation summary and captioned demo.
+- documents: final report, eight-slide presentation, prompts, manual, design rationale with appendices, implementation/evaluation summary and captioned demo.
 - user-research: empathy maps, personas, current journey/task analysis and consolidated survey/research evidence.
 - prototype: executable app, model, dataset provenance and dependency files.
 
@@ -43,6 +43,7 @@ node evaluation\technical\browser-check.cjs
 node evaluation\technical\prototype-check.cjs
 node evaluation\technical\design-update-check.cjs
 node evaluation\technical\transition-check.cjs
+node evaluation\technical\accessibility-check.cjs
 ```
 
 Browser checks need the Edge path recorded in the scripts and Playwright Core. Install if needed: npm.cmd install --prefix .tools/browser playwright-core@1.65.1. Synthetic camera, simulated errors and stubbed speech are identified in the results.
