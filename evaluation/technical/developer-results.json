@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-01",
+  "method": "Automated developer walkthrough of simulated design prototype",
+  "browser": "158.0.4370.45",
+  "human_participants": 0,
+  "tests": [
+    {
+      "id": "D1",
+      "check": "Find supported vocabulary",
+      "result": "Pass"
+    },
+    {
+      "id": "D2",
+      "check": "Capture, confirm and show a word",
+      "result": "Pass"
+    },
+    {
+      "id": "D3",
+      "check": "Correct an uncertain result and undo",
+      "result": "Pass"
+    },
+    {
+      "id": "D4",
+      "check": "Cancel capture and stop preview",
+      "result": "Pass"
+    },
+    {
+      "id": "D5",
+      "check": "Recover from a no-hands error",
+      "result": "Pass"
+    },
+    {
+      "id": "D6",
+      "check": "Optional speech requires explicit action",
+      "result": "Pass"
+    },
+    {
+      "id": "D7",
+      "check": "Readable word and mobile reflow",
+      "result": "Pass"
+    }
+  ],
+  "limits": [
+    "No live signing, audible speech or participant outcomes measured",
+    "SUS and interviews were not administered"
+  ]
+}

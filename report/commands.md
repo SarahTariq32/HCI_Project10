@@ -1,8 +1,0 @@
-﻿# Tools and experiment record
-
-- Source attachments: teacher’s HCI guide read as Word OOXML and the [actual user brief](prompts/project-brief.txt). No research participants or interview transcripts were supplied.
-- Device used: Windows 11 x64 build 26200, AMD Ryzen 3 5300U with Radeon Graphics, 8 logical processors, 16,456,458,240 bytes RAM. Archive exploration used installed Python 3.13.5 and NumPy 2.3.4. Model and app used project-local CPython 3.11.18, NumPy 1.26.4, MediaPipe 0.10.9, OpenCV 4.9.0 and two OpenBLAS threads for the measured model run.
-- Source: Hugging Face revision `1ba8b9fc58ad01431e50031fe3fe31e4d01f689d`, publisher extraction repository `a98ba3a69e89cddbca9196131b30d0fee5acfb25`. Archives were downloaded as data, with no archive code executed.
-- Reproduction commands: `python data/scripts/download.py`, `python data/scripts/audit.py`, `python -m model.train`, `python -m app.server`, `python evaluation/check_capture.py`, and `node evaluation/browser-check.cjs`. Use the project-local Python for measurements. The initial archive download used Python urllib against the pinned publisher URL, and the downloader was saved for repeatability.
-- Design artifacts: the local app’s `?prototype=1` simulates the documented interaction states. The connected Figma account was a different individual's workspace, so the prototype was saved in this project.
-- Evaluation: headless Edge 158.0.4370.33 and Playwright Core exercised the app. The bound local URL was `http://localhost:8765/`. Synthetic blank frames and explicit simulations are marked in the evaluation. There were no runtime LLM prompts. The [actual project prompt](prompts/project-brief.txt) defines the work.

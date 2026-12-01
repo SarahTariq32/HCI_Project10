@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "method": "Developer verification; synthetic camera, replay and simulated states; no participant study",
+  "results": [
+    {
+      "command": "evaluation/technical/browser-check.cjs",
+      "exit_code": 0,
+      "output": "Edge 158.0.4370.45\nPASS: text zoom and programmatic Speak/Stop speech checks, plus synthetic browser video through the real MediaPipe service.\nPASS: mobile overflow, keyboard and focus, uncertainty, correction, undo, retry, cancel, four recovery states and two camera-permission states.\nPASS: real classifier replay in Edge with camera off. Held-out dataset replay \u00c2\u00b7 Expected word: absolutely | Suggested: absolutely\n"
+    },
+    {
+      "command": "evaluation/technical/check_capture.py",
+      "exit_code": 0,
+      "output": "PASS: configured vocabulary, held-out replay, malformed count, MediaPipe and no hands.\r\nBlank capture backend duration: 5.19 seconds.\r\nSynthetic frames only. This check does not measure real camera or participant performance.\r\n"
+    },
+    {
+      "command": "evaluation/technical/prototype-check.cjs",
+      "exit_code": 0,
+      "output": "{\n  \"date\": \"2026-12-01\",\n  \"method\": \"Automated developer walkthrough of simulated design prototype\",\n  \"browser\": \"158.0.4370.45\",\n  \"human_participants\": 0,\n  \"tests\": [\n    {\n      \"id\": \"D1\",\n      \"check\": \"Find supported vocabulary\",\n      \"result\": \"Pass\"\n    },\n    {\n      \"id\": \"D2\",\n      \"check\": \"Capture, confirm and show a word\",\n      \"result\": \"Pass\"\n    },\n    {\n      \"id\": \"D3\",\n      \"check\": \"Correct an uncertain result and undo\",\n      \"result\": \"Pass\"\n    },\n    {\n      \"id\": \"D4\",\n      \"check\": \"Cancel capture and stop preview\",\n      \"result\": \"Pass\"\n    },\n    {\n      \"id\": \"D5\",\n      \"check\": \"Recover from a no-hands error\",\n      \"result\": \"Pass\"\n    },\n    {\n      \"id\": \"D6\",\n      \"check\": \"Optional speech requires explicit action\",\n      \"result\": \"Pass\"\n    },\n    {\n      \"id\": \"D7\",\n      \"check\": \"Readable word and mobile reflow\",\n      \"result\": \"Pass\"\n    }\n  ],\n  \"limits\": [\n    \"No live signing, audible speech or participant outcomes measured\",\n    \"SUS and interviews were not administered\"\n  ]\n}\n"
+    },
+    {
+      "command": ".tools/check-design-update.cjs",
+      "exit_code": 0,
+      "output": "PASS: incomplete tracking, unavailable service, timeout recovery, checking cancellation and vocabulary return.\n",
+      "retained_script": "evaluation/technical/design-update-check.cjs"
+    }
+  ],
+  "post_reorganisation_check": {
+    "method": "Actual local app after source consolidation; saved model replay, camera off",
+    "expected_word": "absolutely",
+    "predicted_word": "absolutely",
+    "result": "Pass"
+  }
+}

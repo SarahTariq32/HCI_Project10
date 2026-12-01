@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-01",
+  "method": "Developer tests of simulated design; speech stubbed; no human participants",
+  "results": [
+    {
+      "test": "Empty correction blocked and cancel restores success",
+      "result": "Pass"
+    },
+    {
+      "test": "Empty correction blocked and cancel restores low",
+      "result": "Pass"
+    },
+    {
+      "test": "Accept and Next sign",
+      "result": "Pass"
+    },
+    {
+      "test": "denied retry retains specific error",
+      "result": "Pass"
+    },
+    {
+      "test": "missing retry retains specific error",
+      "result": "Pass"
+    },
+    {
+      "test": "Speech completion and error preserve confirmed text (stubbed)",
+      "result": "Pass"
+    },
+    {
+      "test": "Stop while checking cancels pending result",
+      "result": "Pass"
+    }
+  ]
+}

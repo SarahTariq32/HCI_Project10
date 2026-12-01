@@ -1,9 +1,9 @@
-﻿/.venv/
-/data/raw/
-/data/private/
-/model/artifacts/
+/.venv/
+/prototype/data/raw/
+/prototype/data/private/
+/prototype/model/artifacts/
 /evaluation/private/
-/demo/recordings/
+/report/recordings/
 __pycache__/
 *.py[cod]
 *.log

@@ -1,52 +1,54 @@
-﻿# Isolated PSL Sign Recognition
+# PSL Word Recognition - HCI Project 10
 
-Individual HCI Project 10. Submission is due November 30, 2026. Presentations start December 1, 2026.
+A local semester prototype for 40 isolated PSL words: camera capture, suggested text with uncertainty, confirmation, correction, retry, undo and optional speech. Full conversations are outside scope.
 
-This local prototype handles one isolated Pakistan Sign Language sign from a verified 40-word vocabulary. It displays a suggested word with uncertainty and lets the signer accept, correct, retry, undo or optionally speak confirmed text. Continuous signing and general PSL coverage are outside scope.
+## Start
 
-## Run on this computer
+Double-click `start-prototype.cmd`, keep its terminal open, and visit http://localhost:8765/. Stop with Ctrl+C. Camera permission is needed for live capture. Replay dataset sample runs the real classifier without the camera. The separate design/clickable-prototype.html simulates input and predictions; its alternative-word suggestions are optional design examples.
 
-In PowerShell, open this folder and run:
+## Submission folders
 
-```powershell
-.\.venv\Scripts\python.exe -m app.server
-```
-
-Open [the application](http://localhost:8765/) in Edge or Chrome. A trained local model is already present on this computer. Stop the terminal server with Ctrl+C if you launched it from the terminal. The [clickable HCI preview](http://localhost:8765/?prototype=1) clearly marks simulated outcomes. **Replay dataset sample** uses original held-out landmark input without enabling the camera.
+- requirements: Word requirements, user stories, priorities, to-be task model and target journey PDF.
+- design: user flows, STN, sketches, visual screens, mapping and clickable preview.
+- diagrams: system architecture and code/state mapping.
+- evaluation: actual model/developer results, task methods, transition coverage and repeatable checks.
+- documents: prompts, manual, design rationale with appendices, implementation/evaluation summary and captioned demo.
+- user-research: empathy maps, personas, current journey/task analysis and consolidated survey/research evidence.
+- prototype: executable app, model, dataset provenance and dependency files.
 
 ## Rebuild on another computer
 
-Use Windows x64, Python 3.11 and a modern browser. A camera is only needed for live capture. Approximately 435 MB are required for the source archives, in addition to Python dependencies and runtime. The original MediaPipe Holistic version is pinned.
+Use Windows x64, Python 3.11 and Edge or Chrome. From the root:
 
 ```powershell
 py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.lock
-.\.venv\Scripts\python.exe data/scripts/download.py
-.\.venv\Scripts\python.exe data/scripts/audit.py
+.\.venv\Scripts\python.exe -m pip install -r prototype\requirements.lock
+cd prototype
+..\.venv\Scripts\python.exe data\scripts\download.py
+..\.venv\Scripts\python.exe data\scripts\audit.py
 $env:OPENBLAS_NUM_THREADS = '2'
-.\.venv\Scripts\python.exe -m model.train
-.\.venv\Scripts\python.exe -m app.server
+..\.venv\Scripts\python.exe -m model.train
+..\.venv\Scripts\python.exe -m app.server
 ```
 
-The download script uses the exact publisher revision and checks SHA-256 before using an archive. Model training writes weights, class indices, preprocessing configuration, split, evaluation and a held-out replay sample. Archives and model artifacts stay local. The application binds to loopback and does not store camera frames or edits. It needs no API key.
+Download scripts pin publisher revisions and verify hashes. Raw archives can be downloaded again. Keep prototype/model/artifacts in a runnable hand-in. The server listens on loopback and does not save camera input or corrections. No API key is needed. The direct dependency list and full lock file serve different purposes.
 
-## Reproduce technical checks
+## Developer verification
 
-With the server running:
+With the app running, execute these from the root:
 
 ```powershell
-.\.venv\Scripts\python.exe evaluation/check_capture.py
-npm.cmd install --prefix .tools/browser playwright-core@1.65.1
-node evaluation/browser-check.cjs
+.\.venv\Scripts\python.exe evaluation\technical\check_capture.py
+node evaluation\technical\browser-check.cjs
+node evaluation\technical\prototype-check.cjs
+node evaluation\technical\design-update-check.cjs
+node evaluation\technical\transition-check.cjs
 ```
 
-The browser check uses the installed Edge executable listed in its script. Confirm its local path if Edge is installed elsewhere. Testing details, including recorded versions, appear in [technical checks](evaluation/technical-checks.md).
+Browser checks need the Edge path recorded in the scripts and Playwright Core. Install if needed: npm.cmd install --prefix .tools/browser playwright-core@1.65.1. Synthetic camera, simulated errors and stubbed speech are identified in the results.
 
-## Evidence and hand-in
+.venv and .tools/python are required by this computer's current runtime. .tools/browser supports repeatable checks. These and .git are local infrastructure, not report deliverables; omit them from a portable hand-in and rebuild as above.
 
-- [Teacher checklist](requirements/teacher-checklist.md), [requirements and use cases](requirements/specification.md)
-- [Dataset audit](data/feasibility.md), [40 verified labels](data/selected-classes.csv), [model results](evaluation/model-results.md)
-- [Source-to-claim table](research/evidence.md), [participant gaps](research/participation-gaps.md)
-- [Flows and STN](design/interaction.md), [wireframes](design/wireframes.md), [architecture](design/architecture.md)
-- [Final report](report/final-report.md), [user manual](report/user-manual.md), [demo recording plan](demo/recording-plan.md)
-- [Presentation](presentation/PSL%20HCI%20Project%2010.pptx), [existing Jira evidence map](report/jira-evidence.md)
+## Evidence limits
+
+The reviewed survey snapshot had 10 consenting submissions, with different totals for optional questions. No interviews, task observation, wireframe-review sessions or 10-15-user usability study were conducted. Body features, community vocabulary agreement and live-signer reliability remain unverified. See the evaluation report and user-research/evidence-and-context.docx. The completed technical prototype does not establish these missing activities.
